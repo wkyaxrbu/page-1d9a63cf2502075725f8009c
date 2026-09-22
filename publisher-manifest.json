@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "4c669fb27b81c1e332687943",
+  "owner": "wkyaxrbu",
+  "repo": "page-1d9a63cf2502075725f8009c",
+  "title": "猫咪",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1d9a63cf2502075725f8009c",
+      "a": "猫咪",
+      "b": "机场官网线路发布页",
+      "entity": "猫咪",
+      "brand": "猫咪",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "0529f2e0aa8a7af3a34087a577301fa983727e6818569b9a0cf0b10f0b06b9d6",
+      "content": {
+        "primary_entity": "猫咪",
+        "keyword1": "猫咪",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备挑选客户端：iOS 选 Shadowrocket 或 Stash，Android 用 Clash Meta，Windows 与 macOS 装 Clash Verge。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "想好常用设备与月流量，再到套餐区挑一档即可。",
+          "AI_CLOSING_TITLE": "选好设备再定套餐",
+          "AI_DESCRIPTION": "，猫咪提供基础版、旗舰版与团队版三档订阅，月付价格从 ¥15 到 ¥85 不等，年付方案换算后更划算。基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 支持 5 台设备并含 IPLC 专线，团队版每月 1000GB 支持 20 台设备并配专属客户经理。订阅做好后按设备类型挑选对应客户端，再依文档导入配置即可使用。",
+          "AI_FAQ_ANSWER_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按常用设备数量选择即可。",
+          "AI_FAQ_ANSWER_2": "旗舰版含 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点，可按游戏类型试用后决定。",
+          "AI_FAQ_ANSWER_3": "三档都支持年付，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用更划算。",
+          "AI_FAQ_ANSWER_4": "iOS 可用 Shadowrocket 或 Stash，Android 用 Clash Meta，桌面端选 Clash Verge，按系统对应安装即可。",
+          "AI_FAQ_ANSWER_5": "流量用尽后可按月续费或升级套餐，团队版还能定制企业路由以匹配多设备协同场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐能同时登录几台设备？",
+          "AI_FAQ_QUESTION_2": "玩外服游戏选哪档套餐更合适？",
+          "AI_FAQ_QUESTION_3": "年付比月付便宜多少？",
+          "AI_FAQ_QUESTION_4": "不同系统该装哪个客户端？",
+          "AI_FAQ_QUESTION_5": "流量用完了怎么办？",
+          "AI_FAQ_TITLE": "套餐与使用常见问答",
+          "AI_FEATURES_INTRO": "三档套餐覆盖个人到团队场景，先算清设备数与月流量需求。",
+          "AI_FEATURES_TITLE": "套餐选择与设备规划",
+          "AI_FEATURE_TEXT_1": "100GB 适合单人手机加笔记本，300GB 可覆盖平板与电视，1000GB 足够小团队共用。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台设备在线，旗舰版 5 台，团队版 20 台，按家里或办公室实际终端数挑选。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用单价更低。",
+          "AI_FEATURE_TITLE_1": "按流量定档位",
+          "AI_FEATURE_TITLE_2": "按设备数选版本",
+          "AI_FEATURE_TITLE_3": "按周期定付费",
+          "AI_GUIDE_INTRO": "选服务、看设备适配、按文档配好订阅，三步走完就能用。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "猫咪提供海外加速订阅服务，按设备类型匹配客户端，再按套餐流量与在线设备数选择档位。基础版适合单人轻度使用，旗舰版覆盖流媒体与游戏场景，团队版面向多设备协作。",
+          "AI_HERO_SUBTITLE": "选对套餐，按设备配客户端",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付低至 ¥150",
+          "AI_HIGHLIGHT_2": "3 至 20 台设备灵活选择",
+          "AI_HIGHLIGHT_3": "解锁流媒体并优化游戏线路",
+          "AI_PLANS_INTRO": "基础版 100GB、旗舰版 300GB、团队版 1000GB，对照设备数量与预算挑选。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先看每月流量、在线设备数与预算，在基础版、旗舰版、团队版之间选定一档。",
+          "AI_STEP_TEXT_2": "确认常用设备系统，iOS、Android、Windows 与 macOS 分别对应不同客户端。",
+          "AI_STEP_TEXT_3": "拿到订阅后按对应客户端文档导入配置，完成后即可正常使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅信息",
+          "AI_VISUAL_TITLE": "猫咪海外加速订阅"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "naxou.cn",
+    "host": "naxou.cn"
+  },
+  "file_hashes": {
+    "index.html": "1e2c97870525f5acfbca61631e8f8b7bb851ae4890e0224045d5d5e29db5c88b",
+    "sitemap.xml": "beb9fece95314fcaa7392dadba4910175dbced0575e2ed0880ab6bb12520b11b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "76c5711d22f3716612448f23eaf284756cec1ac8ea8693ecfd59c5415aab4519",
+    "robots.txt": "66aac0bbcc3eb17c0e5038d3ad8588e2ef88e1699102fd863682a8837faa3cfd",
+    "b30dabb803ebefd4709f4c2b6b430397.txt": "3ea202e4f5d4af47867abd83141932671e0dbf7d61999669309846b2d54fd737"
+  },
+  "revision": "ebf84f30bd853e13cd54cf424147f3c7b4c14d06131127660cdfc9a5a4409885"
+}
